@@ -1,0 +1,18 @@
+# Backup files created by the script
+*.json.bak
+ServerAsClient-backup.json
+
+# PowerShell
+*.ps1xml
+
+# Logs
+*.log
+*.txt
+
+# OS
+Thumbs.db
+.DS_Store
+
+# IDE
+.vscode/
+.idea/
